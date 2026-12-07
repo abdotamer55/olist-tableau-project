@@ -1,0 +1,13 @@
+# OS / editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Office / Tableau temp and lock files
+~$*
+*.twb~
+*.tmp
+*.log
+
+# Tableau auto-saved workbooks
+*.twbx.bak
